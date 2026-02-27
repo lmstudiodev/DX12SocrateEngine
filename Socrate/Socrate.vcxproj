@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <VCProjectVersion>17.0</VCProjectVersion>
+    <Keyword>Win32Proj</Keyword>
+    <ProjectGuid>{1d838290-0144-43a5-ac32-1e3ddd206d21}</ProjectGuid>
+    <RootNamespace>Socrate</RootNamespace>
+    <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>true</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>DynamicLibrary</ConfigurationType>
+    <UseDebugLibraries>false</UseDebugLibraries>
+    <PlatformToolset>v143</PlatformToolset>
+    <WholeProgramOptimization>true</WholeProgramOptimization>
+    <CharacterSet>Unicode</CharacterSet>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="Shared">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets" Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>_DEBUG;SOCRATE_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)\source;</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <WarningLevel>Level3</WarningLevel>
+      <FunctionLevelLinking>true</FunctionLevelLinking>
+      <IntrinsicFunctions>true</IntrinsicFunctions>
+      <SDLCheck>true</SDLCheck>
+      <PreprocessorDefinitions>NDEBUG;SOCRATE_EXPORTS;_WINDOWS;_USRDLL;%(PreprocessorDefinitions)</PreprocessorDefinitions>
+      <ConformanceMode>true</ConformanceMode>
+      <PrecompiledHeader>Use</PrecompiledHeader>
+      <PrecompiledHeaderFile>pch.h</PrecompiledHeaderFile>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <AdditionalIncludeDirectories>$(ProjectDir)\source;</AdditionalIncludeDirectories>
+    </ClCompile>
+    <Link>
+      <SubSystem>Windows</SubSystem>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <EnableUAC>false</EnableUAC>
+    </Link>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <ClInclude Include="source\MouseClass.h" />
+    <ClInclude Include="source\MouseEvent.h" />
+    <ClInclude Include="source\KeyboardEvent.h" />
+    <ClInclude Include="source\KeyboardClass.h" />
+    <ClInclude Include="source\RenderAPI\DirectX12\SCCamera.h" />
+    <ClInclude Include="source\RenderAPI\DirectX12\MemoryManagement\SCDXBufferLoader.h" />
+    <ClInclude Include="source\RenderAPI\DirectX12\Descriptors\SCDescriptorHeap.h" />
+    <ClInclude Include="source\RenderAPI\DirectX12\Pipeline\SCDXPipelineState.h" />
+    <ClInclude Include="source\RenderAPI\DirectX12\Pipeline\SCDXRootSignature.h" />
+    <ClInclude Include="source\RenderAPI\DirectX12\Pipeline\HLSLShader.h" />
+    <ClInclude Include="source\Helpers.h" />
+    <ClInclude Include="source\RenderAPI\DirectX12\SCDXResource.h" />
+    <ClInclude Include="source\EngineSettings.h" />
+    <ClInclude Include="source\RenderAPI\DirectX12\SCDXGISwapChain.h" />
+    <ClInclude Include="source\RenderAPI\DirectX12\SCDXCommandList.h" />
+    <ClInclude Include="source\RenderAPI\DirectX12\SCDXCommandQueue.h" />
+    <ClInclude Include="source\RenderAPI\DirectX12\SCDXDebug.h" />
+    <ClInclude Include="source\RenderAPI\DirectX12\SCDXDevice.h" />
+    <ClInclude Include="source\RenderAPI\DirectX12\SCDXGIAdapter.h" />
+    <ClInclude Include="source\RenderAPI\DirectX12\SCDXGIFactory.h" />
+    <ClInclude Include="source\RenderAPI\RenderAPI.h" />
+    <ClInclude Include="source\Logger.h" />
+    <ClInclude Include="source\MainApplication.h" />
+    <ClInclude Include="source\EngineMin.h" />
+    <ClInclude Include="source\pch.h" />
+    <ClInclude Include="source\RenderAPI\RenderDataTypes.h" />
+    <ClInclude Include="source\Utilities\Utilities.h" />
+    <ClInclude Include="source\Timer.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="source\MouseClass.cpp" />
+    <ClCompile Include="source\MouseEvent.cpp" />
+    <ClCompile Include="source\KeyboardEvent.cpp" />
+    <ClCompile Include="source\KeyboardClass.cpp" />
+    <ClCompile Include="source\RenderAPI\DirectX12\SCCamera.cpp" />
+    <ClCompile Include="source\RenderAPI\DirectX12\MemoryManagement\SCDXBufferLoader.cpp" />
+    <ClCompile Include="source\RenderAPI\DirectX12\Descriptors\SCDescriptorHeap.cpp" />
+    <ClCompile Include="source\RenderAPI\DirectX12\Pipeline\SCDXPipelineState.cpp" />
+    <ClCompile Include="source\RenderAPI\DirectX12\Pipeline\SCDXRootSignature.cpp" />
+    <ClCompile Include="source\RenderAPI\DirectX12\Pipeline\HLSLShader.cpp" />
+    <ClCompile Include="source\RenderAPI\DirectX12\SCDXResource.cpp" />
+    <ClCompile Include="source\RenderAPI\DirectX12\SCDXGISwapChain.cpp" />
+    <ClCompile Include="source\RenderAPI\DirectX12\SCDXCommandList.cpp" />
+    <ClCompile Include="source\RenderAPI\DirectX12\SCDXCommandQueue.cpp" />
+    <ClCompile Include="source\RenderAPI\DirectX12\SCDXDebug.cpp" />
+    <ClCompile Include="source\RenderAPI\DirectX12\SCDXDevice.cpp" />
+    <ClCompile Include="source\RenderAPI\DirectX12\SCDXGIAdapter.cpp" />
+    <ClCompile Include="source\RenderAPI\DirectX12\SCDXGIFactory.cpp" />
+    <ClCompile Include="source\RenderAPI\RenderAPI.cpp" />
+    <ClCompile Include="source\Logger.cpp" />
+    <ClCompile Include="source\MainApplication.cpp" />
+    <ClCompile Include="source\pch.cpp">
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
+    </ClCompile>
+    <ClCompile Include="source\Utilities\Utilities.cpp" />
+    <ClCompile Include="source\Timer.cpp" />
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>
